@@ -2,7 +2,7 @@ Daily Demand Forecasting – Linear Regression Model & Tkinter App
 This project builds a machine learning model to predict daily total
  orders based on several operational features.
 The workflow includes dataset cleaning, outlier removal, feature scaling, model training, evaluation, and finally a graphical interface for making predictions.
-📌 Dataset Description
+ Dataset Description
 The dataset contains daily operational information such as:
 Week of the month
 Day of the week
@@ -14,7 +14,7 @@ Traffic controller orders
 Banking orders
 Target (Total orders)
 The goal is to predict the “Target (Total orders)” based on the input features.
-🧹 1. Data Cleaning & Outlier Removal
+ 1. Data Cleaning & Outlier Removal
 The dataset contained several extreme values.
 Outliers were removed using the IQR (Interquartile Range) method for:
 Non-urgent order
@@ -76,3 +76,4 @@ The project includes:
  Model and scaler saved for deployment.
  Full Tkinter application for real-time predictions.
 This makes the tool suitable for quick operational forecasting based on manually entered order data.
+
